@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Grace</title>
-    <link rel="stylesheet" href="css/style.css?v=14">
+    <link rel="stylesheet" href="css/style.css?v=15">
 </head>
 
 <body>
@@ -17,6 +17,7 @@
         <div class="nav-container">
             <a href="index.html" class="nav-title">The Grace</a>
             <div class="nav-links">
+                <a href="#memories">影像记忆</a>
                 <a href="about.html">关于我们</a>
             </div>
         </div>
@@ -66,6 +67,39 @@
                     onerror="this.parentElement.innerHTML='<div class=\'photo-content\'>💐</div>'">
             </div>
         </div>
+
+        <section class="memory-section" id="memories" aria-labelledby="memory-title">
+            <header class="memory-heading">
+                <h1 id="memory-title">影像记忆</h1>
+                <p>把想珍藏的片刻，留在这里慢慢回看。</p>
+            </header>
+
+            <div class="memory-list">
+                <figure class="memory-item">
+                    <figcaption class="memory-copy">
+                        <h2>抱星星的小羊</h2>
+                        <p class="memory-meta"><time datetime="PT1M38S">01:38</time><span aria-hidden="true">·</span>720p</p>
+                    </figcaption>
+                    <video class="memory-video" controls playsinline preload="none"
+                        poster="videos/stars-and-sheep-poster.jpg" aria-label="播放：抱星星的小羊">
+                        <source src="videos/stars-and-sheep.mp4" type="video/mp4">
+                        你的浏览器暂不支持 HTML 视频播放。
+                    </video>
+                </figure>
+
+                <figure class="memory-item">
+                    <figcaption class="memory-copy">
+                        <h2>小松马</h2>
+                        <p class="memory-meta"><time datetime="PT5M59S">05:59</time><span aria-hidden="true">·</span>720p</p>
+                    </figcaption>
+                    <video class="memory-video" controls playsinline preload="none"
+                        poster="videos/little-horse-poster.jpg" aria-label="播放：小松马">
+                        <source src="videos/little-horse.mp4" type="video/mp4">
+                        你的浏览器暂不支持 HTML 视频播放。
+                    </video>
+                </figure>
+            </div>
+        </section>
     </div>
     <script>
         const musicBtn = document.getElementById('music-btn');
