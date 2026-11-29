@@ -10,7 +10,7 @@
 </head>
 
 <body>
-    <audio id="bgm" src="music/bgm.mp3" loop></audio>
+    <audio id="bgm" src="music/bgm.mp3" preload="none" loop></audio>
     <div class="music-bar">
         <button id="music-btn" class="music-btn" title="播放/暂停音乐">🎵</button>
     </div>
@@ -45,13 +45,13 @@
             return `
             <div class="story-card ${isGirl ? 'girl' : 'boy'} ${story.id > VISIBLE_CARDS ? 'hidden-story' : ''}">
                 ${isGirl ? `
-                    <div class="avatar"><img src="images/girl-avatar.png" alt="女生头像" class="avatar-img"></div>
+                    <div class="avatar"><img src="images/optimized/girl-avatar.webp" alt="女生头像" class="avatar-img" loading="lazy" decoding="async"></div>
                     <div class="bubble girl-bubble">
                         <span class="story-num">${story.id} ${story.emoji}</span>
                         <p>${story.content}</p>
                     </div>
                 ` : `
-                    <div class="avatar"><img src="images/boy-avatar.png" alt="男生头像" class="avatar-img"></div>
+                    <div class="avatar"><img src="images/optimized/boy-avatar.webp" alt="男生头像" class="avatar-img" loading="lazy" decoding="async"></div>
                     <div class="bubble boy-bubble">
                         <span class="story-num">${story.id} ${story.emoji}</span>
                         <p>${story.content}</p>
